@@ -1,5 +1,6 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Link } from "react-router";
+import { assetUrl } from "../data/site";
 
 /* ---------- Buttons ---------- */
 
@@ -122,25 +123,13 @@ export function PageHeader({
 
 /* ---------- Brand ---------- */
 
-export function LogoMark({ className = "", inverse = false }: { className?: string; inverse?: boolean }) {
-  const base = inverse ? "#F5F4ED" : "#183D32";
-  const leaf = "#789477";
-  return (
-    <svg viewBox="0 0 32 32" className={className} aria-hidden>
-      <rect width="32" height="32" rx="7" fill={base} />
-      <path d="M9 23c0-8.3 5.7-14 14-14 0 8.3-5.7 14-14 14Z" fill={leaf} />
-      <path d="M9 23 17.5 14.5" stroke={base} strokeWidth="1.75" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 export function Logo({ inverse = false }: { inverse?: boolean }) {
   return (
-    <span className="inline-flex items-center gap-2.5">
-      <LogoMark className="size-6 shrink-0" inverse={inverse} />
-      <span className={`text-[15px] font-semibold tracking-[-0.015em] ${inverse ? "text-offwhite" : "text-forest"}`}>
-        Master Sustainability
-      </span>
-    </span>
+    <img
+      src={assetUrl(inverse ? "images/logo-inverse.png" : "images/logo.png")}
+      alt="Master Sustainability"
+      className="h-9 w-auto select-none sm:h-10"
+      decoding="async"
+    />
   );
 }
