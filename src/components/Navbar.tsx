@@ -50,7 +50,7 @@ export default function Navbar() {
 
         {/* Single essential primary action */}
         <div className="hidden lg:block">
-          <ButtonLink to={contactLinks.trial} className="h-9 px-4 text-[13.5px]">
+          <ButtonLink to={contactLinks.trial}>
             Request Access
           </ButtonLink>
         </div>

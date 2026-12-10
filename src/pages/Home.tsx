@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Link } from "react-router";
 import {
   ArrowRight,
-  ArrowUpRight,
   RotateCcw,
 } from "lucide-react";
 import { ButtonLink, SectionIntro } from "../components/ui";
@@ -236,8 +235,8 @@ export default function Home() {
                     className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-offwhite transition-colors hover:text-moss"
                   >
                     How Muressons Works{" "}
-                    <ArrowUpRight
-                      className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    <ArrowRight
+                      className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
                       strokeWidth={1.75}
                       aria-hidden
                     />
@@ -264,7 +263,9 @@ export default function Home() {
                 description="Adjust the strategy for one business unit and watch emissions, operating margin, and ESG rating shift together. The full Muressons simulation adds capital allocation, stakeholders, and shocks."
               />
               <div className="mt-6">
-                <ButtonLink to={contactLinks.trial}>Request Access</ButtonLink>
+                <ButtonLink to={contactLinks.trial}>
+                  Request Access <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
+                </ButtonLink>
               </div>
             </Reveal>
 
@@ -354,7 +355,7 @@ export default function Home() {
                 </div>
                 <div className="mt-6 flex flex-wrap items-center gap-4 border-t border-white/15 pt-5">
                   <ButtonLink to={contactLinks.trial} variant="inverse">
-                    Request Access <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
+                    Request Access <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
                   </ButtonLink>
                 </div>
               </div>
@@ -380,7 +381,7 @@ export default function Home() {
                   className="absolute inset-x-0 top-0 h-0.5 bg-forest opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />
                 <div>
-                  <p className="text-xs font-semibold tracking-[0.06em] text-forest uppercase">
+                  <p className="text-xs font-semibold tracking-[0.08em] text-forest uppercase">
                     For Educators · MBA &amp; Executive Programmes
                   </p>
                   <h3 className="mt-2 font-display text-2xl font-medium text-charcoal transition-colors duration-200 group-hover:text-forest">
@@ -394,7 +395,7 @@ export default function Home() {
                 </div>
                 <div className="mt-6">
                   <ButtonLink to="/simulations#lite" variant="secondary">
-                    Muressons for Educators <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
+                    Muressons for Educators <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
                   </ButtonLink>
                 </div>
               </article>
@@ -407,7 +408,7 @@ export default function Home() {
                   className="absolute inset-x-0 top-0 h-0.5 bg-sage opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />
                 <div>
-                  <p className="text-[11px] font-semibold tracking-[0.12em] text-moss uppercase">
+                  <p className="text-xs font-semibold tracking-[0.08em] text-moss uppercase">
                     For Organisations · Leadership Cohorts
                   </p>
                   <h3 className="mt-2 font-display text-2xl font-medium !text-offwhite">
@@ -421,7 +422,7 @@ export default function Home() {
                 </div>
                 <div className="mt-6">
                   <ButtonLink to="/simulations#enterprise" variant="light">
-                    Muressons for Organisations <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
+                    Muressons for Organisations <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
                   </ButtonLink>
                 </div>
               </article>

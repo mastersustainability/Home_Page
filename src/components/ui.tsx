@@ -6,13 +6,13 @@ import { Link } from "react-router";
 type Variant = "primary" | "secondary" | "light" | "inverse";
 
 const base =
-  "inline-flex h-10 items-center justify-center gap-2 rounded-lg px-5 text-sm font-medium whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60";
+  "inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-transparent px-5 font-sans text-sm leading-none font-medium tracking-[-0.01em] whitespace-nowrap transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60";
 
 const variants: Record<Variant, string> = {
   primary: "bg-forest text-white hover:bg-forest-hover",
-  secondary: "border border-moss bg-white text-charcoal hover:border-forest hover:text-forest",
+  secondary: "border-moss bg-white text-charcoal hover:border-forest hover:text-forest",
   light: "bg-offwhite text-forest hover:bg-white",
-  inverse: "border border-white/25 text-white hover:bg-white/10",
+  inverse: "border-white/25 text-white hover:bg-white/10",
 };
 
 export function buttonClass(variant: Variant = "primary", extra = "") {
