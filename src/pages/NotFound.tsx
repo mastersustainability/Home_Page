@@ -10,7 +10,7 @@ export default function NotFound() {
       </h1>
       <p className="mt-4 max-w-md text-lg text-navy-muted">It may have moved, or the link may be out of date.</p>
       <ButtonLink to="/" variant="secondary" className="mt-8">
-        <ArrowLeft className="size-4" strokeWidth={1.75} aria-hidden /> Back to home
+        <ArrowLeft className="size-4" strokeWidth={1.75} aria-hidden /> Back to Home
       </ButtonLink>
     </section>
   );

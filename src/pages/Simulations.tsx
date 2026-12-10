@@ -60,7 +60,7 @@ const editions: Edition[] = [
       "Facilitator console, Debrief Room, and LMS grade exports",
       "Commercial access, configured to organisational requirements",
     ],
-    cta: "Contact us",
+    cta: "Contact Us",
     to: contactLinks.institutional,
     dark: true,
   },

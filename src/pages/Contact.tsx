@@ -10,18 +10,18 @@ import { assetUrl, contactInfo } from "../data/site";
 
 const enquiryTypes = {
   trial: {
-    label: "Trial request",
+    label: "Trial Request",
     product: "UniSim Lite",
     blurb: "Request access to UniSim Lite for a course. Access is free or nominal, subject to approval and verification of faculty or institutional credentials.",
   },
   institutional: {
-    label: "Institutional request",
+    label: "Institutional Request",
     product: "UniSim Enterprise",
     blurb: "Bring the comprehensive simulation to your organisation, business school or university. We'll discuss your cohort, format and organisational requirements.",
   },
   general: {
-    label: "General enquiry",
-    product: "Anything else",
+    label: "General Enquiry",
+    product: "Anything Else",
     blurb: "Questions about our simulations, partnerships or anything else.",
   },
 } as const;
@@ -224,7 +224,7 @@ export default function Contact() {
 
               <div className="flex flex-col-reverse gap-4 border-t border-line pt-6 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-navy-subtle">We only use your details to respond to this enquiry.</p>
-                <SubmitButton label={type === "trial" ? "Request Access" : type === "institutional" ? "Send request" : "Send enquiry"} />
+                <SubmitButton label={type === "trial" ? "Request Access" : type === "institutional" ? "Send Request" : "Send Enquiry"} />
               </div>
             </form>
           )}

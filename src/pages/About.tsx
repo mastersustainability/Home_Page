@@ -94,7 +94,7 @@ export default function About() {
         description="We build business simulations that let students and managers make the trade-offs sustainability forces on every organisation, and learn from what happens next."
       >
         <ButtonLink to="/simulations" variant="light">
-          View simulations <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
+          View Simulations <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
         </ButtonLink>
       </PageHeader>
 

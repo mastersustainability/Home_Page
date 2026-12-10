@@ -235,7 +235,7 @@ export default function Home() {
                     to="/simulations"
                     className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-offwhite transition-colors hover:text-moss"
                   >
-                    How Muressons works{" "}
+                    How Muressons Works{" "}
                     <ArrowUpRight
                       className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                       strokeWidth={1.75}
@@ -394,7 +394,7 @@ export default function Home() {
                 </div>
                 <div className="mt-6">
                   <ButtonLink to="/simulations#lite" variant="secondary">
-                    Muressons for educators <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
+                    Muressons for Educators <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
                   </ButtonLink>
                 </div>
               </article>
@@ -421,7 +421,7 @@ export default function Home() {
                 </div>
                 <div className="mt-6">
                   <ButtonLink to="/simulations#enterprise" variant="light">
-                    Muressons for organisations <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
+                    Muressons for Organisations <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden />
                   </ButtonLink>
                 </div>
               </article>

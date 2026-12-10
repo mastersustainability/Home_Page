@@ -26,7 +26,7 @@ export default function CtaBand({
                 Request Access <ArrowRight className="size-4" strokeWidth={1.75} aria-hidden />
               </ButtonLink>
               <ButtonLink to={contactLinks.institutional} variant="inverse">
-                Contact us
+                Contact Us
               </ButtonLink>
             </div>
           </div>
