@@ -13,7 +13,7 @@ import {
 import { ButtonLink, PageHeader, SectionIntro } from "../components/ui";
 import { Reveal } from "../components/Reveal";
 import CtaBand from "../components/CtaBand";
-import { contactLinks } from "../data/site";
+import { assetUrl, contactLinks } from "../data/site";
 
 // UniSim Enterprise content drawn from "Muressons — A Note on the Simulation".
 
@@ -176,7 +176,7 @@ export default function Simulations() {
       />
 
       <PageHeader
-        image="/images/simulations-header.jpg"
+        image={assetUrl("images/simulations-header.jpg")}
         imageAlt="Close-up of a participant's hand on a laptop trackpad displaying the sustainability simulation dashboard against a deep forest green backdrop"
         imagePosition="object-[65%_50%]"
         title="Five years of consequences in one afternoon—or across a full programme."
@@ -208,7 +208,7 @@ export default function Simulations() {
             <figure className="group">
               <div className="overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-forest/35 group-hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
                 <img
-                  src="/images/simulations-cohort.jpg"
+                  src={assetUrl("images/simulations-cohort.jpg")}
                   alt="Five learners collaborating around a dark wood table with a laptop simulation dashboard and a four-building architectural model of Muressons Group"
                   className="aspect-[16/10] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   loading="lazy"

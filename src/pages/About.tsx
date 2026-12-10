@@ -3,6 +3,7 @@ import { ArrowRight, FileCheck2, GraduationCap, HeartHandshake } from "lucide-re
 import { ButtonLink, PageHeader, SectionIntro } from "../components/ui";
 import { Reveal } from "../components/Reveal";
 import CtaBand from "../components/CtaBand";
+import { assetUrl } from "../data/site";
 
 // Learning philosophy drawn from "Muressons — A Note on the Simulation".
 
@@ -86,7 +87,7 @@ export default function About() {
       />
 
       <PageHeader
-        image="/images/about-header.jpg"
+        image={assetUrl("images/about-header.jpg")}
         imageAlt="Four participants collaborating around a tabletop sustainability simulation board and laptops"
         imagePosition="object-[80%_30%]"
         title="Sustainability is a set of decisions. We help people practise them."
@@ -121,7 +122,7 @@ export default function About() {
             <figure className="group">
               <div className="overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-forest/35 group-hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
                 <img
-                  src="/images/about-purpose.jpg"
+                  src={assetUrl("images/about-purpose.jpg")}
                   alt="Faculty facilitator leading a seminar debrief beside green comparative charts while participants discuss strategies with open notebooks"
                   className="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   loading="eager"

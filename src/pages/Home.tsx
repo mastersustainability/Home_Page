@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { ButtonLink, SectionIntro } from "../components/ui";
 import { Reveal } from "../components/Reveal";
-import { contactLinks } from "../data/site";
+import { assetUrl, contactLinks } from "../data/site";
 import { defaults, levers, marginStatus, simulate, type Levers } from "../lib/scenario";
 
 /*
@@ -46,7 +46,7 @@ export default function Home() {
       <section className="relative overflow-hidden bg-[#0e3327] text-white" aria-label="Introduction">
         {/* Full-width sustainability simulation ecosystem visual */}
         <img
-          src="/images/hero-ecosystem.jpg"
+          src={assetUrl("images/hero-ecosystem.jpg")}
           alt="Connected architectural model of a solar-powered facility, office building, wetland pond, and residential community on a deep forest green surface"
           className="absolute inset-0 h-full w-full object-cover object-[72%_52%] sm:object-[68%_50%] lg:object-right"
           loading="eager"
@@ -160,7 +160,7 @@ export default function Home() {
                 </div>
                 <div className="overflow-hidden lg:col-span-6">
                   <img
-                    src="/images/home-financial-ledger.jpg"
+                    src={assetUrl("images/home-financial-ledger.jpg")}
                     alt="Warm study desk with matte capital blocks, stacked sage tokens, an open ledger notebook, a forest-green pen, and a laptop showing green financial charts"
                     className="h-60 w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03] lg:h-full"
                     loading="lazy"
@@ -174,7 +174,7 @@ export default function Home() {
               <article className="group card-hover flex h-full flex-col overflow-hidden rounded-lg border border-moss bg-white">
                 <div className="aspect-[16/8] w-full overflow-hidden">
                   <img
-                    src="/images/home-second-ledger.jpg"
+                    src={assetUrl("images/home-second-ledger.jpg")}
                     alt="Isometric matte off-white and sage architectural model on deep forest green connecting an industrial plant, river watershed, and community homes"
                     className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                     loading="lazy"

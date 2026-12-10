@@ -4,7 +4,7 @@ import { useSearchParams } from "react-router";
 import { ArrowRight, CircleCheck, Clock, LoaderCircle, Mail, MapPin, Phone } from "lucide-react";
 import { PageHeader, buttonClass } from "../components/ui";
 import { Reveal } from "../components/Reveal";
-import { contactInfo } from "../data/site";
+import { assetUrl, contactInfo } from "../data/site";
 
 /* ---------- Enquiry types ---------- */
 
@@ -89,7 +89,7 @@ export default function Contact() {
       />
 
       <PageHeader
-        image="/images/contact-header.jpg"
+        image={assetUrl("images/contact-header.jpg")}
         imageAlt="Warm oak desk against a matte forest green wall with a laptop displaying an envelope, calendar, and message interface beside a cream envelope, notebook, forest-green pen, and sage cup"
         imagePosition="object-[62%_55%]"
         title="Request access, or start a conversation."
