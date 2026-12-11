@@ -119,19 +119,14 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={100} className="lg:col-span-6">
-            <figure className="group">
-              <div className="overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-forest/35 group-hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
-                <img
-                  src={assetUrl("images/about-purpose.jpg")}
-                  alt="Faculty facilitator leading a seminar debrief beside green comparative charts while participants discuss strategies with open notebooks"
-                  className="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                  loading="eager"
-                />
-              </div>
-              <figcaption className="mt-2.5 text-xs text-navy-subtle">
-                Peer debate in a seminar cohort—comparing strategies across rounds.
-              </figcaption>
-            </figure>
+            <div className="group overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-forest/35 hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
+              <img
+                src={assetUrl("images/about-purpose.jpg")}
+                alt="Faculty facilitator leading a seminar debrief beside green comparative charts while participants discuss strategies with open notebooks"
+                className="aspect-[4/3] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                loading="eager"
+              />
+            </div>
           </Reveal>
         </div>
       </section>

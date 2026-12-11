@@ -205,19 +205,14 @@ export default function Simulations() {
             />
           </Reveal>
           <Reveal delay={100} className="lg:col-span-6">
-            <figure className="group">
-              <div className="overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-forest/35 group-hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
-                <img
-                  src={assetUrl("images/simulations-cohort.jpg")}
-                  alt="Five learners collaborating around a dark wood table with a laptop simulation dashboard and a four-building architectural model of Muressons Group"
-                  className="aspect-[16/10] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption className="mt-2.5 text-xs text-navy-subtle">
-                Teams of a driver and up to five watchers collaborating around the same scenario.
-              </figcaption>
-            </figure>
+            <div className="group overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 hover:border-forest/35 hover:shadow-[0_14px_30px_-14px_rgba(24,61,50,0.16)]">
+              <img
+                src={assetUrl("images/simulations-cohort.jpg")}
+                alt="Five learners collaborating around a dark wood table with a laptop simulation dashboard and a four-building architectural model of Muressons Group"
+                className="aspect-[16/10] w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                loading="lazy"
+              />
+            </div>
           </Reveal>
         </div>
 
