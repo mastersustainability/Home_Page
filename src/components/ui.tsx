@@ -123,12 +123,18 @@ export function PageHeader({
 
 /* ---------- Brand ---------- */
 
-export function Logo({ inverse = false }: { inverse?: boolean }) {
+export function Logo({
+  inverse = false,
+  className = "h-9 sm:h-10",
+}: {
+  inverse?: boolean;
+  className?: string;
+}) {
   return (
     <img
       src={assetUrl(inverse ? "images/logo-inverse.png" : "images/logo.png")}
       alt="Master Sustainability"
-      className="h-9 w-auto select-none sm:h-10"
+      className={`w-auto select-none ${className}`}
       decoding="async"
     />
   );

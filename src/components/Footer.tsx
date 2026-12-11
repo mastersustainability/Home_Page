@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container-page grid gap-10 py-14 md:grid-cols-12 md:py-16">
         <div className="md:col-span-5">
           <Link to="/" aria-label="Master Sustainability — home">
-            <Logo inverse />
+            <Logo inverse className="h-14 sm:h-16" />
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
             UniSim business simulations by Simtech—helping students, faculty, and corporate leaders
