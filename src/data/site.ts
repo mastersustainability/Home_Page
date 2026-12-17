@@ -6,6 +6,7 @@ export const navLinks = [
   { to: "/about", label: "About Us" },
   { to: "/simulations", label: "Simulations" },
   { to: "/contact", label: "Contact Us" },
+  { to: "/facilitator", label: "Facilitator Portal" },
 ] as const;
 
 /** Contact page deep links — each pre-selects the enquiry type. */
